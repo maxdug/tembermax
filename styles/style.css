@@ -1127,3 +1127,14 @@ body#japan {
   background: url(/japan/background.jpg) repeat;
   color: black;
 }
+#japan {
+
+h1 {
+  color: black;
+  font-weight: bold;
+  font-size: 36px;
+}
+p {
+  color: black;
+}
+}
