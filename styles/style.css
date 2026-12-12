@@ -1120,3 +1120,9 @@ textarea:focus, #access-form input[type="password"]:focus {
   padding: 0;
   height: clamp(230px,75vw,670px);
 }
+
+
+
+body.japan {
+  background-image: url(/japan/background.jpg) repeat;
+}
