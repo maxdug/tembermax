@@ -1125,4 +1125,5 @@ textarea:focus, #access-form input[type="password"]:focus {
 
 body#japan {
   background: url(/japan/background.jpg) repeat;
+  color: black;
 }
