@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+
+<meta charset=“utf-8”>
+
+<title>{{ page.title }}</title>
+<meta name="description" content="{{ page.description }}">
+
+<link rel="preconnect" href="https://fonts.bunny.net">
+<link href="https://fonts.bunny.net/css?family=handlee:400" rel="stylesheet" />
+
+<link rel='stylesheet' href='/styles/style.css'>
+
+<style>
+
+@charset "UTF-8";
+
+</style>
+
+<link rel="icon" type="image/png" href="/images/favicon.png"/>
+<link rel="apple-touch-icon" href="/images/favicon.png"/>
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+
+<body id="{{ page.section }}">
+
+
+
+<main>
+{{ content }}
+</main>
+
+
+
+<!--  nav on scroll  -->
+<script>
+
+myID = document.getElementById("myID");
+
+var myScrollFunc = function() {
+  var y = window.scrollY;
+  if (y >= 500) {
+    myID.className = "nav show"
+  } else {
+    myID.className = "nav hide"
+  }
+};
+
+window.addEventListener("scroll", myScrollFunc);
+</script>
+<!--  nav on scroll  -->
+
+
+<!-- S C R I P T S   S T A R T S   H E R E -->
+
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7/jquery.min.js"></script>
+
+<script type="text/javascript">
+  if ("ontouchstart" in window) {
+    document.body.classList.add("touch");
+  }
+</script>
+
+<!-- Back to Top Code -->
+<script type="text/javascript">
+  $(document).ready(function () {
+    // hide #back-top first
+    $("#back-top").hide();
+
+    // fade in #back-top
+    $(function () {
+      $(window).scroll(function () {
+        if ($(this).scrollTop() > 100) {
+          $("#back-top").fadeIn();
+        } else {
+          $("#back-top").fadeOut();
+        }
+      });
+
+      // scroll body to 0px on click
+      $("#back-top a").click(function () {
+        $("body,html").animate(
+          {
+            scrollTop: 0,
+          },
+          800
+        );
+        return false;
+      });
+    });
+  });
+</script><!--  End Back to Top Code  -->
+
+<!-- F A N C Y B O X  C O D E  S T A R T S  H E R E -->
+<script src="/scripts/jquery.mousewheel-3.0.6.pack.js"></script>
+<link
+  rel="stylesheet"
+  href="/styles/fancybox.css"
+  type="text/css"
+  media="screen"
+/>
+<script src="/scripts/jquery.fancybox.pack.js?v=2.0.4"></script>
+<script>
+  $(document).ready(function () {
+    $(".img-modal").fancybox({
+      openEffect: "elastic",
+      closeEffect: "elastic",
+
+      helpers: {
+        title: {
+          type: "none",
+        },
+      },
+    });
+
+    $(".iframe").fancybox({
+      width: "100%",
+      height: "100%",
+      autoScale: false,
+      transitionIn: "none",
+      transitionOut: "none",
+      type: "iframe",
+    });
+  });
+</script>
+
+<script>
+  var images = document.querySelectorAll("img[lazy-src]");
+
+  var listener;
+
+  window.addEventListener(
+    "scroll",
+    (listener = function () {
+      for (var i = 0; i < images.length; i++) {
+        var image = images[i];
+        var scrollTop =
+          document.body.scrollTop + document.documentElement.scrollTop;
+        var clientHeight = window.innerHeight;
+        if (
+          !image.src &&
+          image.getBoundingClientRect().top < scrollTop + clientHeight
+        ) {
+          image.src = image.getAttribute("lazy-src") + "?" + Math.random();
+        }
+      }
+    })
+  );
+  window.addEventListener("load", listener);
+</script>
+<!--  F A N C Y B O X  C O D E  E N D S  H E R E  -->
+
+<!-- H I D D E N  P A G E S -->
+<script
+  src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/3.1.9-1/crypto-js.min.js"
+  integrity="sha384-lp4k1VRKPU9eBnPePjnJ9M2RF3i7PC30gXs70+elCVfgwLwx1tv5+ctxdtwxqZa7"
+  crossorigin="anonymous"
+></script>
+<script type="text/javascript" src="/scripts/form.js"></script>
+
+<!-- S C R I P T S   E N D   H E R E -->
+

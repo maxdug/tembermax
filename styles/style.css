@@ -1126,7 +1126,7 @@ textarea:focus, #access-form input[type="password"]:focus {
 body#japan {
     background: url(/japan/background.jpg) repeat;
     color: #3b1300;
-    font-family: Serif;
+    font-family: 'Handlee', handwriting;
 }
 #japan {
   h1 {
