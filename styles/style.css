@@ -1122,17 +1122,13 @@ textarea:focus, #access-form input[type="password"]:focus {
 }
 
 
-/* 
+
 body#japan {
-  background: url(/japan/background.jpg) repeat;
-  color: black;
-} */
-#japan {
-  body {
     background: url(/japan/background.jpg) repeat;
     color: #3b1300;
     font-family: Serif;
-  }
+}
+#japan {
   h1 {
     font-weight: bold;
     font-size: 36px;
