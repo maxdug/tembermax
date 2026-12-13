@@ -1129,6 +1129,15 @@ body#japan {
     font-family: 'Handlee', handwriting;
 }
 #japan {
+  .article {
+    position: relative;
+  }
+  .stamp {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 390px;
+  }
   h1 {
     font-weight: bold;
     font-size: 36px;
