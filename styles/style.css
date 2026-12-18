@@ -1155,3 +1155,7 @@ body#japan {
     font-weight: normal;
   }
 }
+
+.noFooter #footer {
+	display: none;
+}
