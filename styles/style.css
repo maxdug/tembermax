@@ -1156,6 +1156,6 @@ body#japan {
   }
 }
 
-.noFooter #footer {
+footer.nofooter {
 	display: none;
 }
